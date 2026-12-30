@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="assets/branding/vaultrag_banner.png" alt="VaultRAG — Permission-Aware Enterprise Knowledge Intelligence" width="100%" />
 </p>
 
@@ -196,7 +196,8 @@ Free CPU Docker deployment (Hugging Face Spaces compatible on port `7860`): see 
 - Default `tfidf-lsa-128d-v1` embeddings prioritize CPU speed and offline reproducibility; enable `EMBEDDING_BACKEND=sentence_transformers` for neural dense embeddings.
 - Automated PII detection is deterministic/probabilistic and is **not** a legal compliance certification.
 - Default generation uses a transparent grounded extractive fallback so zero facts are fabricated when free-tier LLM APIs are unconfigured or rate-limited.
-- Live free-tier cloud deployment URLs are pending interactive provider authorization (Vercel / Hugging Face Spaces account connection); deployment configs and Dockerfiles are pre-validated and ready to deploy.
+- **Live Frontend (Vercel Hobby Free Tier):** https://vaultrag-peach.vercel.app (Next.js 15.5.31, READY)
+- **Backend Hosting:** Free CPU Docker config ready at infrastructure/hf-space/Dockerfile (Hugging Face Spaces, port 7860). Once deployed, set NEXT_PUBLIC_API_URL in Vercel project settings and CORS_ORIGINS=https://vaultrag-peach.vercel.app on the Space.
 
 ## License
 
