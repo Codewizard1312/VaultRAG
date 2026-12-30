@@ -26,12 +26,12 @@ export function CardContent({ className, ...props }: React.HTMLAttributes<HTMLDi
 }
 
 const badgeTones: Record<string, string> = {
-  indigo: "bg-indigo-500/12 text-indigo-400 border-indigo-500/25",
-  cyan: "bg-cyan-500/12 text-cyan-400 border-cyan-500/25",
-  emerald: "bg-emerald-500/12 text-emerald-400 border-emerald-500/25",
-  amber: "bg-amber-500/12 text-amber-400 border-amber-500/25",
-  rose: "bg-rose-500/12 text-rose-400 border-rose-500/25",
-  slate: "bg-slate-500/12 text-slate-400 border-slate-500/25",
+  indigo: "bg-indigo-500/15 text-indigo-400 border-indigo-500/25",
+  cyan: "bg-cyan-500/15 text-cyan-400 border-cyan-500/25",
+  emerald: "bg-emerald-500/15 text-emerald-400 border-emerald-500/25",
+  amber: "bg-amber-500/15 text-amber-400 border-amber-500/25",
+  rose: "bg-rose-500/15 text-rose-400 border-rose-500/25",
+  slate: "bg-slate-500/15 text-slate-400 border-slate-500/25",
 };
 
 export function Badge({

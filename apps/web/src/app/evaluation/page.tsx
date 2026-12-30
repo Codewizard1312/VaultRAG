@@ -80,9 +80,9 @@ export default function EvaluationPage() {
                     <YAxis domain={[0, 1]} tick={{ fill: "#94a3b8", fontSize: 11 }} />
                     <Tooltip contentStyle={{ background: "#0d1321", border: "1px solid #1e293b", borderRadius: 8, fontSize: 12 }} />
                     <Legend />
-                    <Bar dataKey="BM25" fill="#F59E0B" radius={[4, 4, 0, 0]} />
-                    <Bar dataKey="Vector" fill="#22D3EE" radius={[4, 4, 0, 0]} />
-                    <Bar dataKey="Hybrid+Rerank" fill="#10B981" radius={[4, 4, 0, 0]} />
+                    <Bar isAnimationActive={false} dataKey="BM25" fill="#F59E0B" radius={[4, 4, 0, 0]} />
+                    <Bar isAnimationActive={false} dataKey="Vector" fill="#22D3EE" radius={[4, 4, 0, 0]} />
+                    <Bar isAnimationActive={false} dataKey="Hybrid+Rerank" fill="#10B981" radius={[4, 4, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
               </CardContent>

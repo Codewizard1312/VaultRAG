@@ -138,7 +138,7 @@ export default function CommandCenterPage() {
                 <XAxis dataKey="name" tick={{ fill: "#94a3b8", fontSize: 11 }} angle={-22} textAnchor="end" interval={0} />
                 <YAxis tick={{ fill: "#94a3b8", fontSize: 11 }} />
                 <Tooltip contentStyle={{ background: "#0d1321", border: "1px solid #1e293b", borderRadius: 8, fontSize: 12 }} />
-                <Bar dataKey="value" fill="#6366F1" radius={[6, 6, 0, 0]} />
+                <Bar isAnimationActive={false} dataKey="value" fill="#6366F1" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </CardContent>
@@ -152,7 +152,7 @@ export default function CommandCenterPage() {
           <CardContent className="flex h-72 flex-col items-center justify-center">
             <ResponsiveContainer width="100%" height="78%">
               <PieChart>
-                <Pie data={data.breakdowns.by_classification} dataKey="value" nameKey="name" innerRadius={48} outerRadius={78} paddingAngle={3}>
+                <Pie isAnimationActive={false} data={data.breakdowns.by_classification} dataKey="value" nameKey="name" innerRadius={48} outerRadius={78} paddingAngle={3}>
                   {data.breakdowns.by_classification.map((_: any, idx: number) => (
                     <Cell key={idx} fill={PIE_COLORS[idx % PIE_COLORS.length]} />
                   ))}

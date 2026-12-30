@@ -79,9 +79,9 @@ export default function SecurityPage() {
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={s.by_type} layout="vertical" margin={{ left: 10 }}>
                 <XAxis type="number" tick={{ fill: "#94a3b8", fontSize: 11 }} />
-                <YAxis type="category" dataKey="name" width={135} tick={{ fill: "#94a3b8", fontSize: 10 }} />
+                <YAxis type="category" dataKey="name" width={175} tick={{ fill: "#94a3b8", fontSize: 10 }} />
                 <Tooltip contentStyle={{ background: "#0d1321", border: "1px solid #1e293b", borderRadius: 8, fontSize: 12 }} />
-                <Bar dataKey="value" fill="#F43F5E" radius={[0, 6, 6, 0]} />
+                <Bar isAnimationActive={false} dataKey="value" fill="#F43F5E" radius={[0, 6, 6, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </CardContent>

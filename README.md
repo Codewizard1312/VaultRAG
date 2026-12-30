@@ -183,6 +183,22 @@ Free CPU Docker deployment (Hugging Face Spaces compatible on port `7860`): see 
 
 ---
 
+## Live Dashboard Screenshots
+
+| Enterprise Command Center | RAG Evaluation Studio (105 Cases) |
+|---|---|
+| ![Command Center](assets/screenshots/command_center.png) | ![Evaluation Studio](assets/screenshots/evaluation_studio.png) |
+
+| IAM Permission Matrix | Knowledge Freshness & Conflicts |
+|---|---|
+| ![IAM Matrix](assets/screenshots/iam_matrix.png) | ![Freshness and Conflicts](assets/screenshots/freshness_conflicts.png) |
+
+| Security Operations Center | PII Governance Center |
+|---|---|
+| ![Security Ops](assets/screenshots/security_ops.png) | ![PII Governance](assets/screenshots/privacy_center.png) |
+
+---
+
 ## Documentation
 
 - [Architecture](docs/ARCHITECTURE.md)

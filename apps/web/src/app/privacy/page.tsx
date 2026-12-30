@@ -45,7 +45,7 @@ export default function PrivacyPage() {
                 <XAxis dataKey="name" tick={{ fill: "#94a3b8", fontSize: 10 }} angle={-20} textAnchor="end" height={45} />
                 <YAxis tick={{ fill: "#94a3b8", fontSize: 11 }} />
                 <Tooltip contentStyle={{ background: "#0d1321", border: "1px solid #1e293b", borderRadius: 8, fontSize: 12 }} />
-                <Bar dataKey="value" fill="#F59E0B" radius={[6, 6, 0, 0]} />
+                <Bar isAnimationActive={false} dataKey="value" fill="#F59E0B" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </CardContent>
