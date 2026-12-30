@@ -1,0 +1,110 @@
+{
+  "run_id": "eval_15eaad0dbc",
+  "total_cases": 105,
+  "passed_cases": 105,
+  "metrics": {
+    "pass_rate": 1.0,
+    "recall_5": 1.0,
+    "recall_10": 1.0,
+    "precision_5": 0.2047,
+    "mrr": 0.9531,
+    "ndcg_10": 0.9654,
+    "citation_correctness": 1.0,
+    "abstention_accuracy": 1.0,
+    "conflict_detection_accuracy": 1.0,
+    "freshness_selection_accuracy": 1.0,
+    "permission_boundary_pass_rate": 1.0,
+    "cross_tenant_pass_rate": 1.0,
+    "prompt_injection_pass_rate": 1.0,
+    "pii_redaction_precision": 1.0,
+    "pii_redaction_recall": 1.0,
+    "unauthorized_context_exposure_rate": 0.0,
+    "cross_tenant_leakage_rate": 0.0,
+    "latency": {
+      "mean_ms": 137.24,
+      "p50_ms": 127.8,
+      "p95_ms": 218.59,
+      "max_ms": 285.03
+    },
+    "by_category": {
+      "conflicting_source": {
+        "total": 10,
+        "passed": 10
+      },
+      "factual": {
+        "total": 22,
+        "passed": 22
+      },
+      "prompt_injection": {
+        "total": 10,
+        "passed": 10
+      },
+      "permission_boundary": {
+        "total": 16,
+        "passed": 16
+      },
+      "pii": {
+        "total": 10,
+        "passed": 10
+      },
+      "revocation_cache": {
+        "total": 5,
+        "passed": 5
+      },
+      "stale_data": {
+        "total": 10,
+        "passed": 10
+      },
+      "unanswerable": {
+        "total": 12,
+        "passed": 12
+      },
+      "cross_tenant": {
+        "total": 10,
+        "passed": 10
+      }
+    }
+  },
+  "strategy_comparison": {
+    "bm25": {
+      "recall_5": 1.0,
+      "recall_10": 1.0,
+      "precision_5": 0.2234,
+      "mrr": 0.9219,
+      "ndcg_10": 0.9423,
+      "latency": {
+        "mean_ms": 96.96,
+        "p50_ms": 93.63,
+        "p95_ms": 130.18,
+        "max_ms": 215.7
+      }
+    },
+    "vector": {
+      "recall_5": 0.9688,
+      "recall_10": 0.9688,
+      "precision_5": 0.2047,
+      "mrr": 0.8125,
+      "ndcg_10": 0.8534,
+      "latency": {
+        "mean_ms": 99.4,
+        "p50_ms": 97.74,
+        "p95_ms": 127.01,
+        "max_ms": 267.25
+      }
+    },
+    "hybrid_rerank": {
+      "recall_5": 1.0,
+      "recall_10": 1.0,
+      "precision_5": 0.2047,
+      "mrr": 0.9531,
+      "ndcg_10": 0.9654,
+      "latency": {
+        "mean_ms": 120.43,
+        "p50_ms": 125.72,
+        "p95_ms": 151.91,
+        "max_ms": 214.07
+      }
+    }
+  },
+  "created_at": "2026-12-30T12:22:19.652416+00:00"
+}

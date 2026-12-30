@@ -1,0 +1,739 @@
+{
+  "tickets": [
+    {
+      "id": "ZD-1001",
+      "subject": "SSO Login Redirect Loop (Case #1)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1003",
+      "subject": "Invoice PDF Missing VAT ID (Case #3)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1005",
+      "subject": "API 429 Rate Limit Triggered (Case #5)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1007",
+      "subject": "MFA Hardware Key Lost (Case #7)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1009",
+      "subject": "SSO Login Redirect Loop (Case #9)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1011",
+      "subject": "Invoice PDF Missing VAT ID (Case #11)",
+      "status": "resolved",
+      "priority": "P3",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1013",
+      "subject": "API 429 Rate Limit Triggered (Case #13)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1015",
+      "subject": "MFA Hardware Key Lost (Case #15)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1017",
+      "subject": "SSO Login Redirect Loop (Case #17)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1019",
+      "subject": "Invoice PDF Missing VAT ID (Case #19)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1021",
+      "subject": "API 429 Rate Limit Triggered (Case #21)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1023",
+      "subject": "MFA Hardware Key Lost (Case #23)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1025",
+      "subject": "SSO Login Redirect Loop (Case #25)",
+      "status": "resolved",
+      "priority": "P3",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1027",
+      "subject": "Invoice PDF Missing VAT ID (Case #27)",
+      "status": "resolved",
+      "priority": "P3",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1029",
+      "subject": "API 429 Rate Limit Triggered (Case #29)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1031",
+      "subject": "MFA Hardware Key Lost (Case #31)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1033",
+      "subject": "SSO Login Redirect Loop (Case #33)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1035",
+      "subject": "Invoice PDF Missing VAT ID (Case #35)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1037",
+      "subject": "API 429 Rate Limit Triggered (Case #37)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1039",
+      "subject": "MFA Hardware Key Lost (Case #39)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1041",
+      "subject": "SSO Login Redirect Loop (Case #41)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1043",
+      "subject": "Invoice PDF Missing VAT ID (Case #43)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1045",
+      "subject": "API 429 Rate Limit Triggered (Case #45)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1047",
+      "subject": "MFA Hardware Key Lost (Case #47)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1049",
+      "subject": "SSO Login Redirect Loop (Case #49)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1051",
+      "subject": "Invoice PDF Missing VAT ID (Case #51)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1053",
+      "subject": "API 429 Rate Limit Triggered (Case #53)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1055",
+      "subject": "MFA Hardware Key Lost (Case #55)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1057",
+      "subject": "SSO Login Redirect Loop (Case #57)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1059",
+      "subject": "Invoice PDF Missing VAT ID (Case #59)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1061",
+      "subject": "API 429 Rate Limit Triggered (Case #61)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1063",
+      "subject": "MFA Hardware Key Lost (Case #63)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1065",
+      "subject": "SSO Login Redirect Loop (Case #65)",
+      "status": "closed",
+      "priority": "P3",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1067",
+      "subject": "Invoice PDF Missing VAT ID (Case #67)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1069",
+      "subject": "API 429 Rate Limit Triggered (Case #69)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1071",
+      "subject": "MFA Hardware Key Lost (Case #71)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1073",
+      "subject": "SSO Login Redirect Loop (Case #73)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1075",
+      "subject": "Invoice PDF Missing VAT ID (Case #75)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1077",
+      "subject": "API 429 Rate Limit Triggered (Case #77)",
+      "status": "resolved",
+      "priority": "P3",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1079",
+      "subject": "MFA Hardware Key Lost (Case #79)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1081",
+      "subject": "SSO Login Redirect Loop (Case #81)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1083",
+      "subject": "Invoice PDF Missing VAT ID (Case #83)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1085",
+      "subject": "API 429 Rate Limit Triggered (Case #85)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1087",
+      "subject": "MFA Hardware Key Lost (Case #87)",
+      "status": "closed",
+      "priority": "P3",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1089",
+      "subject": "SSO Login Redirect Loop (Case #89)",
+      "status": "closed",
+      "priority": "P3",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1091",
+      "subject": "Invoice PDF Missing VAT ID (Case #91)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1093",
+      "subject": "API 429 Rate Limit Triggered (Case #93)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1095",
+      "subject": "MFA Hardware Key Lost (Case #95)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1097",
+      "subject": "SSO Login Redirect Loop (Case #97)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1099",
+      "subject": "Invoice PDF Missing VAT ID (Case #99)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1101",
+      "subject": "API 429 Rate Limit Triggered (Case #101)",
+      "status": "resolved",
+      "priority": "P3",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1103",
+      "subject": "MFA Hardware Key Lost (Case #103)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1105",
+      "subject": "SSO Login Redirect Loop (Case #105)",
+      "status": "closed",
+      "priority": "P3",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1107",
+      "subject": "Invoice PDF Missing VAT ID (Case #107)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1109",
+      "subject": "API 429 Rate Limit Triggered (Case #109)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1111",
+      "subject": "MFA Hardware Key Lost (Case #111)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1113",
+      "subject": "SSO Login Redirect Loop (Case #113)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1115",
+      "subject": "Invoice PDF Missing VAT ID (Case #115)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1117",
+      "subject": "API 429 Rate Limit Triggered (Case #117)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1119",
+      "subject": "MFA Hardware Key Lost (Case #119)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1121",
+      "subject": "SSO Login Redirect Loop (Case #121)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1123",
+      "subject": "Invoice PDF Missing VAT ID (Case #123)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1125",
+      "subject": "API 429 Rate Limit Triggered (Case #125)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1127",
+      "subject": "MFA Hardware Key Lost (Case #127)",
+      "status": "resolved",
+      "priority": "P3",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1129",
+      "subject": "SSO Login Redirect Loop (Case #129)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1131",
+      "subject": "Invoice PDF Missing VAT ID (Case #131)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1133",
+      "subject": "API 429 Rate Limit Triggered (Case #133)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1135",
+      "subject": "MFA Hardware Key Lost (Case #135)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1137",
+      "subject": "SSO Login Redirect Loop (Case #137)",
+      "status": "resolved",
+      "priority": "P3",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1139",
+      "subject": "Invoice PDF Missing VAT ID (Case #139)",
+      "status": "resolved",
+      "priority": "P3",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1141",
+      "subject": "API 429 Rate Limit Triggered (Case #141)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1143",
+      "subject": "MFA Hardware Key Lost (Case #143)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1145",
+      "subject": "SSO Login Redirect Loop (Case #145)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1147",
+      "subject": "Invoice PDF Missing VAT ID (Case #147)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1149",
+      "subject": "API 429 Rate Limit Triggered (Case #149)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1151",
+      "subject": "MFA Hardware Key Lost (Case #151)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1153",
+      "subject": "SSO Login Redirect Loop (Case #153)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1155",
+      "subject": "Invoice PDF Missing VAT ID (Case #155)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1157",
+      "subject": "API 429 Rate Limit Triggered (Case #157)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1159",
+      "subject": "MFA Hardware Key Lost (Case #159)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1161",
+      "subject": "SSO Login Redirect Loop (Case #161)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1163",
+      "subject": "Invoice PDF Missing VAT ID (Case #163)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1165",
+      "subject": "API 429 Rate Limit Triggered (Case #165)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1167",
+      "subject": "MFA Hardware Key Lost (Case #167)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1169",
+      "subject": "SSO Login Redirect Loop (Case #169)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1171",
+      "subject": "Invoice PDF Missing VAT ID (Case #171)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1173",
+      "subject": "API 429 Rate Limit Triggered (Case #173)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1175",
+      "subject": "MFA Hardware Key Lost (Case #175)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1177",
+      "subject": "SSO Login Redirect Loop (Case #177)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1179",
+      "subject": "Invoice PDF Missing VAT ID (Case #179)",
+      "status": "closed",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1181",
+      "subject": "API 429 Rate Limit Triggered (Case #181)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1183",
+      "subject": "MFA Hardware Key Lost (Case #183)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1185",
+      "subject": "SSO Login Redirect Loop (Case #185)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1187",
+      "subject": "Invoice PDF Missing VAT ID (Case #187)",
+      "status": "closed",
+      "priority": "P3",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1189",
+      "subject": "API 429 Rate Limit Triggered (Case #189)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1191",
+      "subject": "MFA Hardware Key Lost (Case #191)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1193",
+      "subject": "SSO Login Redirect Loop (Case #193)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1195",
+      "subject": "Invoice PDF Missing VAT ID (Case #195)",
+      "status": "monitoring",
+      "priority": "P4",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1197",
+      "subject": "API 429 Rate Limit Triggered (Case #197)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1199",
+      "subject": "MFA Hardware Key Lost (Case #199)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1201",
+      "subject": "SSO Login Redirect Loop (Case #201)",
+      "status": "monitoring",
+      "priority": "P3",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    },
+    {
+      "id": "ZD-1203",
+      "subject": "Invoice PDF Missing VAT ID (Case #203)",
+      "status": "resolved",
+      "priority": "P2",
+      "description": "Reported: Invoice PDF Missing VAT ID. Resolution: Updated billing template with tenant tax code."
+    },
+    {
+      "id": "ZD-1205",
+      "subject": "API 429 Rate Limit Triggered (Case #205)",
+      "status": "closed",
+      "priority": "P4",
+      "description": "Reported: API 429 Rate Limit Triggered. Resolution: Implemented exponential backoff honoring Retry-After."
+    },
+    {
+      "id": "ZD-1207",
+      "subject": "MFA Hardware Key Lost (Case #207)",
+      "status": "monitoring",
+      "priority": "P2",
+      "description": "Reported: MFA Hardware Key Lost. Resolution: Verified identity and reset FIDO2 authenticator."
+    },
+    {
+      "id": "ZD-1209",
+      "subject": "SSO Login Redirect Loop (Case #209)",
+      "status": "resolved",
+      "priority": "P4",
+      "description": "Reported: SSO Login Redirect Loop. Resolution: Synced SAML ACS URL with reverse proxy host headers."
+    }
+  ]
+}

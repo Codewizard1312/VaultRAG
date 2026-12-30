@@ -1,0 +1,642 @@
+[
+  {
+    "id": "msg_0001",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "liam.patel",
+    "ts": "2026-08-20T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #1]"
+  },
+  {
+    "id": "msg_0003",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "david.okafor",
+    "ts": "2026-11-24T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #3]"
+  },
+  {
+    "id": "msg_0005",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "kenji.sato",
+    "ts": "2026-10-03T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #5]"
+  },
+  {
+    "id": "msg_0007",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "david.okafor",
+    "ts": "2026-09-06T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #7]"
+  },
+  {
+    "id": "msg_0009",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "priya.nair",
+    "ts": "2026-10-21T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #9]"
+  },
+  {
+    "id": "msg_0011",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "jordan.brooks",
+    "ts": "2026-08-08T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #11]"
+  },
+  {
+    "id": "msg_0013",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "priya.nair",
+    "ts": "2026-10-04T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #13]"
+  },
+  {
+    "id": "msg_0015",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "david.okafor",
+    "ts": "2026-10-04T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #15]"
+  },
+  {
+    "id": "msg_0017",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "liam.patel",
+    "ts": "2026-08-15T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #17]"
+  },
+  {
+    "id": "msg_0019",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "priya.nair",
+    "ts": "2026-09-29T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #19]"
+  },
+  {
+    "id": "msg_0021",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "sofia.morales",
+    "ts": "2026-10-05T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #21]"
+  },
+  {
+    "id": "msg_0023",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "sofia.morales",
+    "ts": "2026-10-31T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #23]"
+  },
+  {
+    "id": "msg_0025",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "sofia.morales",
+    "ts": "2026-08-08T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #25]"
+  },
+  {
+    "id": "msg_0027",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "liam.patel",
+    "ts": "2026-11-11T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #27]"
+  },
+  {
+    "id": "msg_0029",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "jordan.brooks",
+    "ts": "2026-11-11T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #29]"
+  },
+  {
+    "id": "msg_0031",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "kenji.sato",
+    "ts": "2026-10-08T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #31]"
+  },
+  {
+    "id": "msg_0033",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "priya.nair",
+    "ts": "2026-10-02T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #33]"
+  },
+  {
+    "id": "msg_0035",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "liam.patel",
+    "ts": "2026-08-16T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #35]"
+  },
+  {
+    "id": "msg_0037",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "priya.nair",
+    "ts": "2026-09-02T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #37]"
+  },
+  {
+    "id": "msg_0039",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "priya.nair",
+    "ts": "2026-10-13T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #39]"
+  },
+  {
+    "id": "msg_0041",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "sofia.morales",
+    "ts": "2026-10-23T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #41]"
+  },
+  {
+    "id": "msg_0043",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "david.okafor",
+    "ts": "2026-09-23T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #43]"
+  },
+  {
+    "id": "msg_0045",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "priya.nair",
+    "ts": "2026-08-20T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #45]"
+  },
+  {
+    "id": "msg_0047",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "liam.patel",
+    "ts": "2026-09-29T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #47]"
+  },
+  {
+    "id": "msg_0049",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "david.okafor",
+    "ts": "2026-09-29T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #49]"
+  },
+  {
+    "id": "msg_0051",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "sofia.morales",
+    "ts": "2026-09-06T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #51]"
+  },
+  {
+    "id": "msg_0053",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "david.okafor",
+    "ts": "2026-08-30T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #53]"
+  },
+  {
+    "id": "msg_0055",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "david.okafor",
+    "ts": "2026-08-05T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #55]"
+  },
+  {
+    "id": "msg_0057",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "priya.nair",
+    "ts": "2026-11-27T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #57]"
+  },
+  {
+    "id": "msg_0059",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "priya.nair",
+    "ts": "2026-09-07T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #59]"
+  },
+  {
+    "id": "msg_0061",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "jordan.brooks",
+    "ts": "2026-10-07T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #61]"
+  },
+  {
+    "id": "msg_0063",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "david.okafor",
+    "ts": "2026-11-07T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #63]"
+  },
+  {
+    "id": "msg_0065",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "david.okafor",
+    "ts": "2026-10-20T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #65]"
+  },
+  {
+    "id": "msg_0067",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "sofia.morales",
+    "ts": "2026-10-18T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #67]"
+  },
+  {
+    "id": "msg_0069",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "david.okafor",
+    "ts": "2026-10-29T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #69]"
+  },
+  {
+    "id": "msg_0071",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "kenji.sato",
+    "ts": "2026-08-27T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #71]"
+  },
+  {
+    "id": "msg_0073",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "sofia.morales",
+    "ts": "2026-11-02T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #73]"
+  },
+  {
+    "id": "msg_0075",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "jordan.brooks",
+    "ts": "2026-11-25T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #75]"
+  },
+  {
+    "id": "msg_0077",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "liam.patel",
+    "ts": "2026-08-15T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #77]"
+  },
+  {
+    "id": "msg_0079",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "liam.patel",
+    "ts": "2026-10-31T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #79]"
+  },
+  {
+    "id": "msg_0081",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "jordan.brooks",
+    "ts": "2026-11-16T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #81]"
+  },
+  {
+    "id": "msg_0083",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "david.okafor",
+    "ts": "2026-09-02T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #83]"
+  },
+  {
+    "id": "msg_0085",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "sofia.morales",
+    "ts": "2026-11-09T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #85]"
+  },
+  {
+    "id": "msg_0087",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "jordan.brooks",
+    "ts": "2026-08-31T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #87]"
+  },
+  {
+    "id": "msg_0089",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "liam.patel",
+    "ts": "2026-10-22T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #89]"
+  },
+  {
+    "id": "msg_0091",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "kenji.sato",
+    "ts": "2026-08-04T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #91]"
+  },
+  {
+    "id": "msg_0093",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "jordan.brooks",
+    "ts": "2026-08-06T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #93]"
+  },
+  {
+    "id": "msg_0095",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "jordan.brooks",
+    "ts": "2026-11-05T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #95]"
+  },
+  {
+    "id": "msg_0097",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "jordan.brooks",
+    "ts": "2026-08-16T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #97]"
+  },
+  {
+    "id": "msg_0099",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "kenji.sato",
+    "ts": "2026-09-02T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #99]"
+  },
+  {
+    "id": "msg_0101",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "jordan.brooks",
+    "ts": "2026-09-15T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #101]"
+  },
+  {
+    "id": "msg_0103",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "priya.nair",
+    "ts": "2026-08-22T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #103]"
+  },
+  {
+    "id": "msg_0105",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "priya.nair",
+    "ts": "2026-10-07T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #105]"
+  },
+  {
+    "id": "msg_0107",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "kenji.sato",
+    "ts": "2026-09-27T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #107]"
+  },
+  {
+    "id": "msg_0109",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "kenji.sato",
+    "ts": "2026-08-14T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #109]"
+  },
+  {
+    "id": "msg_0111",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "david.okafor",
+    "ts": "2026-11-17T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #111]"
+  },
+  {
+    "id": "msg_0113",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "jordan.brooks",
+    "ts": "2026-08-08T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #113]"
+  },
+  {
+    "id": "msg_0115",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "liam.patel",
+    "ts": "2026-10-06T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #115]"
+  },
+  {
+    "id": "msg_0117",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "priya.nair",
+    "ts": "2026-09-08T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #117]"
+  },
+  {
+    "id": "msg_0119",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "priya.nair",
+    "ts": "2026-08-23T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #119]"
+  },
+  {
+    "id": "msg_0121",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "david.okafor",
+    "ts": "2026-08-17T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #121]"
+  },
+  {
+    "id": "msg_0123",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "sofia.morales",
+    "ts": "2026-10-20T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #123]"
+  },
+  {
+    "id": "msg_0125",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "kenji.sato",
+    "ts": "2026-10-26T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #125]"
+  },
+  {
+    "id": "msg_0127",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "david.okafor",
+    "ts": "2026-09-19T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #127]"
+  },
+  {
+    "id": "msg_0129",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "david.okafor",
+    "ts": "2026-10-18T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #129]"
+  },
+  {
+    "id": "msg_0131",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "sofia.morales",
+    "ts": "2026-11-07T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #131]"
+  },
+  {
+    "id": "msg_0133",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "sofia.morales",
+    "ts": "2026-08-20T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #133]"
+  },
+  {
+    "id": "msg_0135",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "sofia.morales",
+    "ts": "2026-08-10T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #135]"
+  },
+  {
+    "id": "msg_0137",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "sofia.morales",
+    "ts": "2026-09-20T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #137]"
+  },
+  {
+    "id": "msg_0139",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "liam.patel",
+    "ts": "2026-11-20T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #139]"
+  },
+  {
+    "id": "msg_0141",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "david.okafor",
+    "ts": "2026-09-29T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #141]"
+  },
+  {
+    "id": "msg_0143",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "liam.patel",
+    "ts": "2026-09-03T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #143]"
+  },
+  {
+    "id": "msg_0145",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "jordan.brooks",
+    "ts": "2026-09-29T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #145]"
+  },
+  {
+    "id": "msg_0147",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "kenji.sato",
+    "ts": "2026-11-19T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #147]"
+  },
+  {
+    "id": "msg_0149",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "david.okafor",
+    "ts": "2026-09-03T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #149]"
+  },
+  {
+    "id": "msg_0151",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "jordan.brooks",
+    "ts": "2026-09-17T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #151]"
+  },
+  {
+    "id": "msg_0153",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "priya.nair",
+    "ts": "2026-09-24T09:00:00+00:00",
+    "text": "Staging deploy passed all integration and auth regression tests. [ref #153]"
+  },
+  {
+    "id": "msg_0155",
+    "platform": "slack",
+    "channel": "#support-triage",
+    "user": "jordan.brooks",
+    "ts": "2026-09-21T09:00:00+00:00",
+    "text": "Shared GDPR DPA v4.2 approved Legal link with enterprise prospect. [ref #155]"
+  },
+  {
+    "id": "msg_0157",
+    "platform": "slack",
+    "channel": "#engineering",
+    "user": "jordan.brooks",
+    "ts": "2026-10-03T09:00:00+00:00",
+    "text": "New-hire orientation runs Tuesdays at 10:00 UTC. [ref #157]"
+  },
+  {
+    "id": "msg_0159",
+    "platform": "slack",
+    "channel": "#hr-updates",
+    "user": "sofia.morales",
+    "ts": "2026-11-01T09:00:00+00:00",
+    "text": "FIDO2 MFA active for all engineering and admin accounts. [ref #159]"
+  }
+]

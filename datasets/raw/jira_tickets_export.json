@@ -1,0 +1,949 @@
+{
+  "issues": [
+    {
+      "key": "MRD-1002",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #2)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1004",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #4)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1006",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #6)",
+        "status": "resolved",
+        "priority": "P2",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1008",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #8)",
+        "status": "monitoring",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1010",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #10)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1012",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #12)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1014",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #14)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1016",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #16)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1018",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #18)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1020",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #20)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1022",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #22)",
+        "status": "monitoring",
+        "priority": "P2",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1024",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #24)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1026",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #26)",
+        "status": "closed",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1028",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #28)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1030",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #30)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1032",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #32)",
+        "status": "resolved",
+        "priority": "P3",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1034",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #34)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1036",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #36)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1038",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #38)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1040",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #40)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1042",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #42)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1044",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #44)",
+        "status": "closed",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1046",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #46)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1048",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #48)",
+        "status": "monitoring",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1050",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #50)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1052",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #52)",
+        "status": "monitoring",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1054",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #54)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1056",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #56)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1058",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #58)",
+        "status": "monitoring",
+        "priority": "P2",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1060",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #60)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1062",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #62)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1064",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #64)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1066",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #66)",
+        "status": "resolved",
+        "priority": "P2",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1068",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #68)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1070",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #70)",
+        "status": "monitoring",
+        "priority": "P2",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1072",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #72)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1074",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #74)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1076",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #76)",
+        "status": "resolved",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1078",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #78)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1080",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #80)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1082",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #82)",
+        "status": "resolved",
+        "priority": "P3",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1084",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #84)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1086",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #86)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1088",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #88)",
+        "status": "resolved",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1090",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #90)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1092",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #92)",
+        "status": "resolved",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1094",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #94)",
+        "status": "resolved",
+        "priority": "P2",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1096",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #96)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1098",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #98)",
+        "status": "closed",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1100",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #100)",
+        "status": "resolved",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1102",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #102)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1104",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #104)",
+        "status": "resolved",
+        "priority": "P3",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1106",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #106)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1108",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #108)",
+        "status": "resolved",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1110",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #110)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1112",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #112)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1114",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #114)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1116",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #116)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1118",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #118)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1120",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #120)",
+        "status": "closed",
+        "priority": "P4",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1122",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #122)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1124",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #124)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1126",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #126)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1128",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #128)",
+        "status": "monitoring",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1130",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #130)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1132",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #132)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1134",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #134)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1136",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #136)",
+        "status": "closed",
+        "priority": "P4",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1138",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #138)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1140",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #140)",
+        "status": "monitoring",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1142",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #142)",
+        "status": "closed",
+        "priority": "P4",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1144",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #144)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1146",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #146)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1148",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #148)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1150",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #150)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1152",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #152)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1154",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #154)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1156",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #156)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1158",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #158)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1160",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #160)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1162",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #162)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1164",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #164)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1166",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #166)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1168",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #168)",
+        "status": "resolved",
+        "priority": "P3",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1170",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #170)",
+        "status": "closed",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1172",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #172)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1174",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #174)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1176",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #176)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1178",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #178)",
+        "status": "closed",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1180",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #180)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1182",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #182)",
+        "status": "resolved",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1184",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #184)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1186",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #186)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1188",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #188)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1190",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #190)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1192",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #192)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1194",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #194)",
+        "status": "closed",
+        "priority": "P2",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1196",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #196)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1198",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #198)",
+        "status": "monitoring",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1200",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #200)",
+        "status": "monitoring",
+        "priority": "P4",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1202",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #202)",
+        "status": "resolved",
+        "priority": "P4",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    },
+    {
+      "key": "MRD-1204",
+      "fields": {
+        "summary": "Password Reset Link Expired (Case #204)",
+        "status": "resolved",
+        "priority": "P2",
+        "description": "Reported: Password Reset Link Expired. Resolution: Reset tokens remain valid for 30 minutes."
+      }
+    },
+    {
+      "key": "MRD-1206",
+      "fields": {
+        "summary": "Webhook Signature Mismatch (Case #206)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Webhook Signature Mismatch. Resolution: Compute HMAC-SHA256 over raw request bytes."
+      }
+    },
+    {
+      "key": "MRD-1208",
+      "fields": {
+        "summary": "Role Change Not Reflected (Case #208)",
+        "status": "closed",
+        "priority": "P3",
+        "description": "Reported: Role Change Not Reflected. Resolution: Incremented policy version and invalidated cache."
+      }
+    },
+    {
+      "key": "MRD-1210",
+      "fields": {
+        "summary": "Slow Dashboard Export CSV (Case #210)",
+        "status": "resolved",
+        "priority": "P3",
+        "description": "Reported: Slow Dashboard Export CSV. Resolution: Added streaming response generator and pagination."
+      }
+    }
+  ]
+}

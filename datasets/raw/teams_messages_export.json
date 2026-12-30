@@ -1,0 +1,642 @@
+[
+  {
+    "id": "msg_0002",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "jordan.brooks",
+    "ts": "2026-09-25T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #2]"
+  },
+  {
+    "id": "msg_0004",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "priya.nair",
+    "ts": "2026-10-30T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #4]"
+  },
+  {
+    "id": "msg_0006",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "liam.patel",
+    "ts": "2026-08-20T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #6]"
+  },
+  {
+    "id": "msg_0008",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "priya.nair",
+    "ts": "2026-09-20T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #8]"
+  },
+  {
+    "id": "msg_0010",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "david.okafor",
+    "ts": "2026-09-13T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #10]"
+  },
+  {
+    "id": "msg_0012",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "priya.nair",
+    "ts": "2026-10-07T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #12]"
+  },
+  {
+    "id": "msg_0014",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "liam.patel",
+    "ts": "2026-08-27T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #14]"
+  },
+  {
+    "id": "msg_0016",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "sofia.morales",
+    "ts": "2026-08-26T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #16]"
+  },
+  {
+    "id": "msg_0018",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "jordan.brooks",
+    "ts": "2026-10-26T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #18]"
+  },
+  {
+    "id": "msg_0020",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "jordan.brooks",
+    "ts": "2026-10-31T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #20]"
+  },
+  {
+    "id": "msg_0022",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "kenji.sato",
+    "ts": "2026-08-31T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #22]"
+  },
+  {
+    "id": "msg_0024",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "sofia.morales",
+    "ts": "2026-10-19T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #24]"
+  },
+  {
+    "id": "msg_0026",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "priya.nair",
+    "ts": "2026-11-20T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #26]"
+  },
+  {
+    "id": "msg_0028",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "liam.patel",
+    "ts": "2026-10-12T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #28]"
+  },
+  {
+    "id": "msg_0030",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "jordan.brooks",
+    "ts": "2026-11-03T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #30]"
+  },
+  {
+    "id": "msg_0032",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "david.okafor",
+    "ts": "2026-10-19T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #32]"
+  },
+  {
+    "id": "msg_0034",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "david.okafor",
+    "ts": "2026-11-23T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #34]"
+  },
+  {
+    "id": "msg_0036",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "david.okafor",
+    "ts": "2026-10-12T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #36]"
+  },
+  {
+    "id": "msg_0038",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "kenji.sato",
+    "ts": "2026-08-13T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #38]"
+  },
+  {
+    "id": "msg_0040",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "david.okafor",
+    "ts": "2026-11-30T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #40]"
+  },
+  {
+    "id": "msg_0042",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "david.okafor",
+    "ts": "2026-08-13T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #42]"
+  },
+  {
+    "id": "msg_0044",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "jordan.brooks",
+    "ts": "2026-08-28T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #44]"
+  },
+  {
+    "id": "msg_0046",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "priya.nair",
+    "ts": "2026-08-08T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #46]"
+  },
+  {
+    "id": "msg_0048",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "liam.patel",
+    "ts": "2026-10-27T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #48]"
+  },
+  {
+    "id": "msg_0050",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "kenji.sato",
+    "ts": "2026-10-12T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #50]"
+  },
+  {
+    "id": "msg_0052",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "jordan.brooks",
+    "ts": "2026-08-20T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #52]"
+  },
+  {
+    "id": "msg_0054",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "liam.patel",
+    "ts": "2026-08-15T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #54]"
+  },
+  {
+    "id": "msg_0056",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "liam.patel",
+    "ts": "2026-09-12T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #56]"
+  },
+  {
+    "id": "msg_0058",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "david.okafor",
+    "ts": "2026-09-16T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #58]"
+  },
+  {
+    "id": "msg_0060",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "kenji.sato",
+    "ts": "2026-11-20T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #60]"
+  },
+  {
+    "id": "msg_0062",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "liam.patel",
+    "ts": "2026-08-12T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #62]"
+  },
+  {
+    "id": "msg_0064",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "kenji.sato",
+    "ts": "2026-10-28T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #64]"
+  },
+  {
+    "id": "msg_0066",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "liam.patel",
+    "ts": "2026-10-03T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #66]"
+  },
+  {
+    "id": "msg_0068",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "david.okafor",
+    "ts": "2026-10-26T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #68]"
+  },
+  {
+    "id": "msg_0070",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "kenji.sato",
+    "ts": "2026-10-01T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #70]"
+  },
+  {
+    "id": "msg_0072",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "priya.nair",
+    "ts": "2026-11-24T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #72]"
+  },
+  {
+    "id": "msg_0074",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "jordan.brooks",
+    "ts": "2026-11-22T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #74]"
+  },
+  {
+    "id": "msg_0076",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "kenji.sato",
+    "ts": "2026-10-30T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #76]"
+  },
+  {
+    "id": "msg_0078",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "kenji.sato",
+    "ts": "2026-09-12T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #78]"
+  },
+  {
+    "id": "msg_0080",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "liam.patel",
+    "ts": "2026-10-01T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #80]"
+  },
+  {
+    "id": "msg_0082",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "priya.nair",
+    "ts": "2026-11-03T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #82]"
+  },
+  {
+    "id": "msg_0084",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "sofia.morales",
+    "ts": "2026-08-24T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #84]"
+  },
+  {
+    "id": "msg_0086",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "priya.nair",
+    "ts": "2026-09-14T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #86]"
+  },
+  {
+    "id": "msg_0088",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "kenji.sato",
+    "ts": "2026-08-23T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #88]"
+  },
+  {
+    "id": "msg_0090",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "kenji.sato",
+    "ts": "2026-09-17T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #90]"
+  },
+  {
+    "id": "msg_0092",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "sofia.morales",
+    "ts": "2026-09-18T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #92]"
+  },
+  {
+    "id": "msg_0094",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "david.okafor",
+    "ts": "2026-10-11T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #94]"
+  },
+  {
+    "id": "msg_0096",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "kenji.sato",
+    "ts": "2026-09-16T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #96]"
+  },
+  {
+    "id": "msg_0098",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "jordan.brooks",
+    "ts": "2026-10-30T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #98]"
+  },
+  {
+    "id": "msg_0100",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "sofia.morales",
+    "ts": "2026-08-14T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #100]"
+  },
+  {
+    "id": "msg_0102",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "kenji.sato",
+    "ts": "2026-08-21T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #102]"
+  },
+  {
+    "id": "msg_0104",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "kenji.sato",
+    "ts": "2026-10-17T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #104]"
+  },
+  {
+    "id": "msg_0106",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "jordan.brooks",
+    "ts": "2026-10-14T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #106]"
+  },
+  {
+    "id": "msg_0108",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "jordan.brooks",
+    "ts": "2026-10-18T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #108]"
+  },
+  {
+    "id": "msg_0110",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "david.okafor",
+    "ts": "2026-08-17T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #110]"
+  },
+  {
+    "id": "msg_0112",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "david.okafor",
+    "ts": "2026-10-15T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #112]"
+  },
+  {
+    "id": "msg_0114",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "david.okafor",
+    "ts": "2026-09-01T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #114]"
+  },
+  {
+    "id": "msg_0116",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "liam.patel",
+    "ts": "2026-08-29T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #116]"
+  },
+  {
+    "id": "msg_0118",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "sofia.morales",
+    "ts": "2026-09-13T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #118]"
+  },
+  {
+    "id": "msg_0120",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "david.okafor",
+    "ts": "2026-10-02T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #120]"
+  },
+  {
+    "id": "msg_0122",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "jordan.brooks",
+    "ts": "2026-09-16T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #122]"
+  },
+  {
+    "id": "msg_0124",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "liam.patel",
+    "ts": "2026-08-16T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #124]"
+  },
+  {
+    "id": "msg_0126",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "david.okafor",
+    "ts": "2026-10-30T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #126]"
+  },
+  {
+    "id": "msg_0128",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "priya.nair",
+    "ts": "2026-09-06T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #128]"
+  },
+  {
+    "id": "msg_0130",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "kenji.sato",
+    "ts": "2026-09-28T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #130]"
+  },
+  {
+    "id": "msg_0132",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "david.okafor",
+    "ts": "2026-11-03T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #132]"
+  },
+  {
+    "id": "msg_0134",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "sofia.morales",
+    "ts": "2026-10-18T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #134]"
+  },
+  {
+    "id": "msg_0136",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "priya.nair",
+    "ts": "2026-09-02T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #136]"
+  },
+  {
+    "id": "msg_0138",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "kenji.sato",
+    "ts": "2026-09-25T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #138]"
+  },
+  {
+    "id": "msg_0140",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "liam.patel",
+    "ts": "2026-08-30T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #140]"
+  },
+  {
+    "id": "msg_0142",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "priya.nair",
+    "ts": "2026-08-25T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #142]"
+  },
+  {
+    "id": "msg_0144",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "david.okafor",
+    "ts": "2026-09-09T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #144]"
+  },
+  {
+    "id": "msg_0146",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "david.okafor",
+    "ts": "2026-08-21T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #146]"
+  },
+  {
+    "id": "msg_0148",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "sofia.morales",
+    "ts": "2026-11-02T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #148]"
+  },
+  {
+    "id": "msg_0150",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "liam.patel",
+    "ts": "2026-10-22T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #150]"
+  },
+  {
+    "id": "msg_0152",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "sofia.morales",
+    "ts": "2026-10-01T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #152]"
+  },
+  {
+    "id": "msg_0154",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "sofia.morales",
+    "ts": "2026-10-07T09:00:00+00:00",
+    "text": "Rotate temporary sandbox API keys before Friday freeze. [ref #154]"
+  },
+  {
+    "id": "msg_0156",
+    "platform": "teams",
+    "channel": "#finance-ops",
+    "user": "sofia.morales",
+    "ts": "2026-10-16T09:00:00+00:00",
+    "text": "P95 retrieval latency steady under 45ms after index rebuild. [ref #156]"
+  },
+  {
+    "id": "msg_0158",
+    "platform": "teams",
+    "channel": "#secops",
+    "user": "sofia.morales",
+    "ts": "2026-10-22T09:00:00+00:00",
+    "text": "Tag new storage buckets with tenant and cost-center labels. [ref #158]"
+  },
+  {
+    "id": "msg_0160",
+    "platform": "teams",
+    "channel": "#sales-deals",
+    "user": "kenji.sato",
+    "ts": "2026-08-30T09:00:00+00:00",
+    "text": "Quarterly security audit checklist due Friday. [ref #160]"
+  }
+]

@@ -1,0 +1,1 @@
+﻿"""VaultRAG FastAPI backend."""
